@@ -17,7 +17,9 @@ def evaluate():
     from vllm import LLM, SamplingParams 
     
     # 1000 random questions, alwayst the same ones (seed = 0)
-    ds = load_dataset('cais/mmlu', 'all', split = 'test').shuffle(seed = 0).select(range(1000))
+    ds = load_dataset('cais/mmlu', 'all', split = 'test') \
+        .shuffle(seed = 0) \
+        .select(range(1000))
     
     msgs = []
     for r in ds:
