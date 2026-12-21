@@ -3,7 +3,7 @@
 Improving math reasoning of **Qwen/Qwen3.5-4B** with distillation + LoRA SFT, then GRPO.
 All training ran on Modal H100s.
 
-## Results (thinking off)
+## Results ( thinking off )
 
 | Model | MATH-500 (3 seeds) | GSM8K (3 seeds) | MMLU (1k subset) |
 |---|---|---|---|
@@ -34,7 +34,7 @@ Training compute: about $10.60 at $4.29/h (SFT v2 path alone: about $3.50).
 
 ![GRPO reward](grpo_reward.png)
 
-Reward stayed flat (~0.8), and MATH-500 moved +0.2 (within noise).
+Reward stayed flat (0.8), and MATH-500 moved +0.2 (within noise).
 Likely causes: 17–48% of completions clipped at 2048 tokens, and a short run (250 steps × 8 problems).
 
 ## Lessons
