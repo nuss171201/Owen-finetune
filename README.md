@@ -47,6 +47,5 @@ Likely causes: 17–48% of completions clipped at 2048 tokens, and a short run (
 
 ```
 pip install -r requirements.txt
-modal run --detach 07_sft.py
 ```
 GRPO uses its own image pins inside `09_grpo.py` (vLLM 0.35 needs transformers 5.25.1).
